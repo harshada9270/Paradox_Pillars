@@ -1,0 +1,32 @@
+# Java build output
+/build/
+/target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Deployment/output staging
+/_war_stage/
+
+# Logs
+*.log
+
+# IDE metadata (Eclipse/STS/VS Code)
+.settings/
+.project
+.classpath
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Keep repository clean of local scratch files
+hello.txt
